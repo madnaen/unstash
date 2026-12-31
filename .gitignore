@@ -9,3 +9,5 @@ dist
 video/.hyperframes
 video/out
 video/data/*-raw.json
+video-story/.hyperframes
+video-story/out

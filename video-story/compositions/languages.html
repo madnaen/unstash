@@ -1,0 +1,81 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: transparent; color: #F4EDE0; font-family: "Inter", sans-serif; padding: 160px 64px 190px; display: flex; flex-direction: column; }
+    .frame {
+      flex: 1;
+      background: rgba(8, 10, 16, 0.44);
+      border: 1.5px solid rgba(244, 237, 224, 0.28);
+      padding: 68px 58px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .mast { display: flex; justify-content: space-between; border-bottom: 1px solid rgba(244, 237, 224, 0.22); padding-bottom: 24px; font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 500; letter-spacing: 0.04em; }
+    .acc { color: #F0875E; font-weight: 600; }
+    .mut { color: #C6BEB0; }
+    
+    .title { font-family: "Playfair Display", serif; font-size: 86px; line-height: 1.03; font-weight: 700; font-style: italic; color: #F4EDE0; }
+    .sub { margin-top: 20px; font-size: 32px; color: #C6BEB0; }
+    .stack { height: 44px; display: flex; width: 100%; border: 1.5px solid rgba(244, 237, 224, 0.35); overflow: hidden; border-radius: 3px; transform-origin: left center; }
+    .list { border-top: 1.5px solid rgba(244, 237, 224, 0.26); border-bottom: 1.5px solid rgba(244, 237, 224, 0.26); }
+    .lang-row { display: grid; grid-template-columns: 340px 1fr 130px; align-items: center; gap: 20px; padding: 40px 0; border-bottom: 1px solid rgba(244, 237, 224, 0.14); }
+    .lang-row:last-child { border-bottom: none; }
+    .lang-left { display: flex; align-items: center; gap: 16px; }
+    .lang-idx { font-family: "IBM Plex Mono", monospace; font-size: 24px; color: #C6BEB0; }
+    .lang-dot { width: 18px; height: 18px; border-radius: 3px; flex-shrink: 0; }
+    .lang-name { font-size: 36px; font-weight: 600; color: #F4EDE0; }
+    .lang-track { height: 18px; background: rgba(244, 237, 224, 0.12); border-radius: 3px; overflow: hidden; }
+    .lang-fill { height: 100%; border-radius: 3px; transform-origin: left center; }
+    .lang-pct { font-family: "IBM Plex Mono", monospace; font-size: 30px; font-weight: 600; text-align: right; color: #F4EDE0; }
+    .foot { font-family: "IBM Plex Mono", monospace; font-size: 26px; color: #C6BEB0; }
+  
+</style>
+  <div id="root" data-composition-id="languages" data-width="1080" data-height="1920">
+    <div id="slg-card" class="frame">
+      <div id="slg-mast" class="mast"><span class="acc" style="display:inline-flex;align-items:center;gap:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="#F4EDE0" aria-hidden="true" style="display:inline-block;vertical-align:middle;flex-shrink:0;"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>TOP LANGUAGES</span></span><span class="mut">V / VII</span></div>
+      <div>
+        <div id="slg-title" class="title">Tongues chosen<br/>by craft.</div>
+        <div id="slg-sub" class="sub">Active across 7+ GitHub languages.</div>
+      </div>
+      <div id="slg-stack" class="stack"><div style="width:28.571428571428566%;background:#7A7469;height:100%;"></div><div style="width:28.12960235640648%;background:#3178C6;height:100%;"></div><div style="width:14.727540500736374%;background:#D4B014;height:100%;"></div><div style="width:14.580265095729011%;background:#3572A5;height:100%;"></div><div style="width:13.991163475699556%;background:#E04D2F;height:100%;"></div></div>
+      <div class="list"><div id="slg-r-0" class="lang-row">
+  <div class="lang-left"><span class="lang-idx">01</span><span class="lang-dot" style="background:#7A7469;"></span><span class="lang-name">Makefile</span></div>
+  <div class="lang-track"><div id="slg-f-0" class="lang-fill" style="width:100%;background:#7A7469;"></div></div>
+  <div class="lang-pct">19.4%</div>
+</div><div id="slg-r-1" class="lang-row">
+  <div class="lang-left"><span class="lang-idx">02</span><span class="lang-dot" style="background:#3178C6;"></span><span class="lang-name">TypeScript</span></div>
+  <div class="lang-track"><div id="slg-f-1" class="lang-fill" style="width:98.4536082474227%;background:#3178C6;"></div></div>
+  <div class="lang-pct">19.1%</div>
+</div><div id="slg-r-2" class="lang-row">
+  <div class="lang-left"><span class="lang-idx">03</span><span class="lang-dot" style="background:#D4B014;"></span><span class="lang-name">JavaScript</span></div>
+  <div class="lang-track"><div id="slg-f-2" class="lang-fill" style="width:51.54639175257733%;background:#D4B014;"></div></div>
+  <div class="lang-pct">10.0%</div>
+</div><div id="slg-r-3" class="lang-row">
+  <div class="lang-left"><span class="lang-idx">04</span><span class="lang-dot" style="background:#3572A5;"></span><span class="lang-name">Python</span></div>
+  <div class="lang-track"><div id="slg-f-3" class="lang-fill" style="width:51.03092783505156%;background:#3572A5;"></div></div>
+  <div class="lang-pct">9.9%</div>
+</div><div id="slg-r-4" class="lang-row">
+  <div class="lang-left"><span class="lang-idx">05</span><span class="lang-dot" style="background:#E04D2F;"></span><span class="lang-name">Swift</span></div>
+  <div class="lang-track"><div id="slg-f-4" class="lang-fill" style="width:48.96907216494846%;background:#E04D2F;"></div></div>
+  <div class="lang-pct">9.5%</div>
+</div></div>
+      <div id="slg-foot" class="foot">Weighted by active repos &amp; 2026 commits.</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#slg-card", { opacity: 0 }, { opacity: 1, duration: 0.35 }, 0.0);
+    tl.fromTo("#slg-mast", { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.38 }, 0.08);
+    tl.fromTo("#slg-title", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.52, ease: "power3.out" }, 0.18);
+    tl.fromTo("#slg-sub", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.4);
+    tl.fromTo("#slg-stack", { scaleX: 0 }, { scaleX: 1, duration: 0.85, ease: "power3.out" }, 0.5);
+    for (let i = 0; i < 5; i++) {
+      tl.fromTo("#slg-r-" + i, { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.48, ease: "power3.out" }, 0.72 + i * 0.16);
+      tl.fromTo("#slg-f-" + i, { scaleX: 0 }, { scaleX: 1, duration: 0.65, ease: "power3.out" }, 0.84 + i * 0.16);
+    }
+    tl.fromTo("#slg-foot", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 1.9);
+    tl.to("#slg-card", { opacity: 0, y: -14, duration: 0.35, ease: "power2.in" }, 3.55);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["languages"] = tl;
+  </script>
+</template>
