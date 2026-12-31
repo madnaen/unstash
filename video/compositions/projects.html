@@ -1,0 +1,152 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #141311;
+      color: #F3EFE6;
+      font-family: "Inter", sans-serif;
+      padding: 64px;
+      display: flex;
+      flex-direction: column;
+    }
+    .pj-frame {
+      flex: 1;
+      background: #1E1C19;
+      border: 2px solid #F3EFE6;
+      padding: 64px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .pj-mast {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1.5px solid #36322C;
+      padding-bottom: 24px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 22px;
+      font-weight: 600;
+    }
+    .pj-accent { color: #EE724A; }
+    .pj-muted { color: #B5AEA0; font-weight: 500; }
+    .pj-hero {
+      display: flex;
+      align-items: baseline;
+      gap: 24px;
+    }
+    .pj-big {
+      font-family: "Playfair Display", serif;
+      font-size: 168px;
+      line-height: 0.85;
+      color: #EE724A;
+      font-weight: 700;
+    }
+    .pj-big-lbl {
+      font-family: "Playfair Display", serif;
+      font-size: 56px;
+      line-height: 1.05;
+      font-style: italic;
+    }
+    .pj-list {
+      border-top: 1.5px solid #36322C;
+      border-bottom: 1.5px solid #36322C;
+      padding: 12px 0;
+    }
+    .repo-row { padding: 20px 0; }
+    .repo-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+    .repo-name {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      font-weight: 600;
+      color: #F3EFE6;
+    }
+    .repo-meta {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 21px;
+      color: #B5AEA0;
+    }
+    .repo-track {
+      height: 10px;
+      background: #2C2924;
+      border-radius: 2px;
+      overflow: hidden;
+    }
+    .repo-fill {
+      height: 100%;
+      background: #EE724A;
+      transform-origin: left center;
+    }
+    .pj-cats {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 20px;
+      color: #B5AEA0;
+    }
+    .pj-cats strong { color: #F3EFE6; }
+  </style>
+  <div id="root" data-composition-id="projects" data-width="1080" data-height="1350">
+    <div id="pj-card" class="pj-frame">
+      <div id="pj-mast" class="pj-mast">
+        <span class="pj-accent">POLA &amp; REPOSITORI</span>
+        <span class="pj-muted">CH 06 / 07</span>
+      </div>
+      <div id="pj-hero" class="pj-hero">
+        <div class="pj-big">86</div>
+        <div class="pj-big-lbl">repo baru<br/>dibuat di 2026.</div>
+      </div>
+      <div class="pj-list"><div id="repo-row-0" class="repo-row">
+  <div class="repo-top">
+    <span class="repo-name">wang</span>
+    <span class="repo-meta">C · 385 commit</span>
+  </div>
+  <div class="repo-track"><div id="repo-fill-0" class="repo-fill" style="width:100%;"></div></div>
+</div><div id="repo-row-1" class="repo-row">
+  <div class="repo-top">
+    <span class="repo-name">numbawang</span>
+    <span class="repo-meta">Makefile · 190 commit</span>
+  </div>
+  <div class="repo-track"><div id="repo-fill-1" class="repo-fill" style="width:49%;"></div></div>
+</div><div id="repo-row-2" class="repo-row">
+  <div class="repo-top">
+    <span class="repo-name">karawangdev-web</span>
+    <span class="repo-meta">TypeScript · 164 commit</span>
+  </div>
+  <div class="repo-track"><div id="repo-fill-2" class="repo-fill" style="width:43%;"></div></div>
+</div><div id="repo-row-3" class="repo-row">
+  <div class="repo-top">
+    <span class="repo-name">otomatisasi-checksheet</span>
+    <span class="repo-meta">Python · 144 commit</span>
+  </div>
+  <div class="repo-track"><div id="repo-fill-3" class="repo-fill" style="width:37%;"></div></div>
+</div><div id="repo-row-4" class="repo-row">
+  <div class="repo-top">
+    <span class="repo-name">Beberes</span>
+    <span class="repo-meta">TypeScript · 97 commit</span>
+  </div>
+  <div class="repo-track"><div id="repo-fill-4" class="repo-fill" style="width:25%;"></div></div>
+</div></div>
+      <div id="pj-cats" class="pj-cats">
+        <strong>32</strong> CLI &amp; Dev Tool &nbsp;·&nbsp; <strong>7</strong> Web &amp; Frontend &nbsp;·&nbsp; <strong>6</strong> AI &amp; Otomasi
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#pj-mast", { opacity: 0, y: -14 }, { opacity: 1, y: 0, duration: 0.3 }, 0.05);
+    tl.fromTo("#pj-hero", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.14);
+    for (let i = 0; i < 5; i++) {
+      tl.fromTo("#repo-row-" + i, { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.36, ease: "power3.out" }, 0.38 + i * 0.1);
+      tl.fromTo("#repo-fill-" + i, { scaleX: 0 }, { scaleX: 1, duration: 0.48, ease: "power3.out" }, 0.48 + i * 0.1);
+    }
+    tl.fromTo("#pj-cats", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.4 }, 1.15);
+    tl.to("#pj-card", { opacity: 0, y: -16, duration: 0.24, ease: "power2.in" }, 2.28);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["projects"] = tl;
+  </script>
+</template>

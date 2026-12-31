@@ -1,0 +1,40 @@
+// Curated official GitHub Linguist hex colors for common languages.
+const LANGUAGE_COLORS: Record<string, string> = {
+  TypeScript: '#3178C6',
+  JavaScript: '#D4B014',
+  Python: '#3572A5',
+  Rust: '#C46838',
+  Go: '#0096B5',
+  Dart: '#008899',
+  Kotlin: '#8A5CF5',
+  Swift: '#E04D2F',
+  Java: '#B07219',
+  'C#': '#178600',
+  C: '#6B6E75',
+  'C++': '#D64974',
+  Ruby: '#A31F1E',
+  PHP: '#565F9A',
+  HTML: '#C94B28',
+  CSS: '#663399',
+  SCSS: '#B84A7F',
+  Vue: '#3B9E70',
+  Svelte: '#D93B0D',
+  Astro: '#C94C18',
+  Shell: '#5C8A38',
+  Dockerfile: '#384D54',
+  Lua: '#242494',
+  Elixir: '#6E4A7E',
+  Haskell: '#5E5086',
+  Zig: '#C9841A',
+  Nix: '#5F77B3',
+  Markdown: '#4A5568',
+  JSON: '#6E6B63',
+  SQL: '#C25947',
+  R: '#2368A6',
+  Scala: '#B52D2C',
+  OCaml: '#C76C14',
+};
+
+export function getLanguageColor(language: string): string {
+  return LANGUAGE_COLORS[language] ?? '#7A7469';
+}

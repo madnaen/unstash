@@ -1,0 +1,109 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #F4F1EA;
+      color: #171614;
+      font-family: "Inter", sans-serif;
+      padding: 64px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .intro-frame {
+      position: relative;
+      flex: 1;
+      background: #FBF9F4;
+      border: 2px solid #171614;
+      padding: 64px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .intro-mast {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px solid #D6CFC2;
+      padding-bottom: 24px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 22px;
+      font-weight: 600;
+    }
+    .intro-accent { color: #B93818; }
+    .intro-muted { color: #524E46; font-weight: 500; }
+    .intro-center { padding: 40px 0; }
+    .intro-year {
+      font-family: "Playfair Display", serif;
+      font-size: 230px;
+      line-height: 0.86;
+      letter-spacing: -0.04em;
+      color: #B93818;
+      font-weight: 700;
+    }
+    .intro-headline {
+      margin-top: 32px;
+      font-family: "Playfair Display", serif;
+      font-size: 74px;
+      line-height: 1.02;
+      font-style: italic;
+      color: #171614;
+    }
+    .intro-profile {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      border-top: 1.5px solid #171614;
+      padding-top: 36px;
+    }
+    .intro-avatar {
+      width: 112px;
+      height: 112px;
+      border-radius: 10px;
+      border: 2px solid #171614;
+      object-fit: cover;
+    }
+    .intro-name {
+      font-family: "Playfair Display", serif;
+      font-size: 50px;
+      line-height: 1.05;
+      font-weight: 700;
+    }
+    .intro-handle {
+      margin-top: 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 24px;
+      color: #524E46;
+    }
+  </style>
+  <div id="root" data-composition-id="intro" data-width="1080" data-height="1350">
+    <div id="intro-card" class="intro-frame">
+      <div id="intro-mast" class="intro-mast">
+        <span class="intro-accent">UNSTASH / VOL. 2026</span>
+        <span class="intro-muted">CH 01 / 07</span>
+      </div>
+      <div class="intro-center">
+        <div id="intro-year" class="intro-year">2026</div>
+        <div id="intro-headline" class="intro-headline">Setahun kode<br/>yang kamu bangun.</div>
+      </div>
+      <div id="intro-profile" class="intro-profile">
+        <img class="intro-avatar" src="assets/avatar.jpg" alt="madnaen" />
+        <div>
+          <div class="intro-name">Ahmad Zulkarnaen</div>
+          <div class="intro-handle">@madnaen · github.com/madnaen</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#intro-mast", { opacity: 0, y: -18 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.08);
+    tl.fromTo("#intro-year", { opacity: 0, y: 54, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.65, ease: "power4.out" }, 0.25);
+    tl.fromTo("#intro-headline", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }, 0.55);
+    tl.fromTo("#intro-profile", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }, 0.92);
+    tl.to("#intro-card", { opacity: 0, y: -18, duration: 0.28, ease: "power2.in" }, 2.86);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["intro"] = tl;
+  </script>
+</template>
