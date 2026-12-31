@@ -6,8 +6,6 @@ dist
 .env.*
 !.env.example
 .wrangler
-video/.hyperframes
-video/out
-video/data/*-raw.json
-video-story/.hyperframes
-video-story/out
+.hyperframes
+.unstash-build
+out
